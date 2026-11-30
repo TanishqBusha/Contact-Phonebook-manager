@@ -23,7 +23,6 @@ void delete_contact();
 int main()
 {
 int choice;
-
 load_contacts();
 
 do
