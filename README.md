@@ -125,7 +125,8 @@ Through this project, the following C programming concepts can be practiced:
 
 Tanishq Busha
 
-GitHub: "YOUR-USERNAME" (https://github.com/YOUR-USERNAME)
+GitHub: TanishqBusha
+(https://github.com/TanishqBusha)
 
 📄 License
 
