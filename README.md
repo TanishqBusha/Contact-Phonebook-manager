@@ -123,7 +123,7 @@ Through this project, the following C programming concepts can be practiced:
 
 👨‍💻 Author
 
-Your Name
+Tanishq Busha
 
 GitHub: "YOUR-USERNAME" (https://github.com/YOUR-USERNAME)
 
