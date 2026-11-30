@@ -8,7 +8,6 @@ char phone[16];
 };
 
 struct contact c[100];
-
 int count = 0;
 
 // Function declarations
