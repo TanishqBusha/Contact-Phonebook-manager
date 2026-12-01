@@ -50,7 +50,7 @@ Phonebook-Manager/
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/Phonebook-Manager.git
+git clone https://github.com/TanishqBusha/Phonebook-Manager.git
 
 2. Navigate to the Project Folder
 
